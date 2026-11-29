@@ -1,6 +1,6 @@
 # Sivate Releases
 
-Official compiled releases and in-app updates for **Sivate** — a private, direct, end-to-end encrypted desktop messenger for sharing messages, links, and files across Windows and macOS. After first-time Launch future updates install and sign automatically via Check for updates inside Sivate.
+Official compiled releases and in-app updates for **Sivate** — a private, direct, end-to-end encrypted desktop messenger for sharing messages, links, and files across Windows and macOS. After first-time launch future updates install and sign automatically via Check for updates inside Sivate.
 
 ## Downloads
 Grab the latest build from **[Releases](../../releases/latest)**:
