@@ -13,3 +13,4 @@ Grab the latest build from **[Releases](../../releases/latest)**:
 - **macOS:** Unzip `Sivate.app`, then run once in Terminal:
 ```bash
 xattr -cr ~/Downloads/Sivate.app && codesign --force --deep -s - ~/Downloads/Sivate.app
+ 
