@@ -1,1 +1,1 @@
-Sivate Releases
+Sivate Releases - Direct Encrypted Exchange
